@@ -1,10 +1,11 @@
-## Welcome to the Square9APIHelperLibrary wiki
+# Welcome to the Square9APIHelperLibrary wiki
 
 This wiki is still a work in progress, please feel free to come back to this page to see new content as it is added. 
 
-# Quickstart
+# Square9API
 
 To start using this library add the [.dll](https://github.com/chrisstoll1/Square9APIHelperLibrary/releases) as a reference in your project along with the dependencies, or install the [NuGet](https://www.nuget.org/packages/Square9APIHelperLibrary/) package. 
+## Quickstart
 
 1. Add the following using statements to the top of your application
 
