@@ -6,7 +6,6 @@ This wiki is still a work in progress, please feel free to come back to this pag
 
 To start using this library add the [.dll](https://github.com/chrisstoll1/Square9APIHelperLibrary/releases) as a reference in your project along with the dependencies, or install the [NuGet](https://www.nuget.org/packages/Square9APIHelperLibrary/) package. 
 
-### Quickstart
 1. Add the following using statements to the top of your application
 
 	    using Square9APIHelperLibrary;
