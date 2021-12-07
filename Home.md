@@ -4,18 +4,18 @@
 This wiki is still a work in progress, please feel free to come back to this page to see new content as it is added. 
 
 To start using this library add the [.dll](https://github.com/chrisstoll1/Square9APIHelperLibrary/releases) as a reference in your project along with the dependencies, or install the [NuGet](https://www.nuget.org/packages/Square9APIHelperLibrary/) package. 
-## Quickstart
+# Quickstart
 
 1. Add the following using statements to the top of your application
 
 	    using Square9APIHelperLibrary;
 	    using Square9APIHelperLibrary.DataTypes;
 
-2. Create a new Square9API object, it will take three parameters for the **Endpoint**, **Username**, and **Password**
+2. Create a new [Square9API](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki#square9api-class) object, it will take three [parameters](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki#parameters) for the **Endpoint**, **Username**, and **Password**
 
 	   Square9API Connection = new Square9API(Endpoint, Username, Password);
 
-3. Before you can start interfacing with the API, you must first get a new license from the server by calling the method below
+3. Before you can start interfacing with the API, you must first get a new license from the server by calling the [method below](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#createlicense)
 
 	    Connection.CreateLicense();
 4. Once you've obtained a license, you can call other methods in the library as needed. Below is an example of some code that will loop through and print the ID of each database on the server
@@ -47,4 +47,97 @@ The constructor for this class sets the ApiClient attribute to a new RestSharp.R
  - **Default** | *string* - The default SQL instance returned by the server (loaded everytime a new license is created)
  - **License** | *License* - Cached license, contains connection information
 ## Methods
+A list of all methods in the Square9API Class 
+ - IsAdmin()
+ - GetDefault()
+ - GetUsername()
+ - UpdateEmailOptions(int, EmailServer)
+ - GetEmailOptions(int)
+ - CreateStamp(Stamp)
+ - GetStamps()
+ - DeleteStamp(Stamp)
+ - GetRegistration()
+ - RequestWebRegistration(string, string)
+ - ManualRegistration(string, string, string)
+ - [CreateLicense](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#createlicense)()
+ - [DeleteLicense](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#deletelicense)([\[License\]](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#license-class))
+ - GetDatabases([int])
+ - GetAdminDatabases([int])
+ - CreateDatabase(AdminDatabase)
+ - UpdateDatabase(AdminDatabase)
+ - DeleteDatabase(int, [bool])
+ - RebuildDatabaseIndex(int)
+ - GetArchives(int, [int])
+ - GetAdminArchives(int, [int])
+ - GetArchiveFields(int, int)
+ - CreateArchive(int, NewAdminArchive)
+ - DeleteArchive(int, int)
+ - UpdateArchive(int, AdminArchive)
+ - GetGlobalArchiveOptions(int)
+ - UpdateGlobalArchiveOptions(int, GlobalArchiveOptions)
+ - RebuildArchiveContentIndex(int, int, [int])
+ - GetSearches(int, [int], [int])
+ - GetSearchResults(int, Search, [int], [int], [int], [int], [int])
+ - GetSearchCount(int, Search, [int], [int], [int], [int], [int])
+ - CreateSearch(int, NewAdminSearch)
+ - DeleteSearch(int, int)
+ - UpdateSearch(int, AdminSearch)
+ - GetAdminSearches(int, [int])
+ - GetInboxes()
+ - GetInbox(int)
+ - GetAdminInboxes()
+ - GetAdminInboxSecurity(int)
+ - GetGlobalInboxOptions()
+ - UpdateGlobalInboxOptions(GlobalInboxOptions)
+ - CreateInbox(NewAdminInbox)
+ - DeleteInbox(int)
+ - GetFields(int, [int])
+ - CreatField(int, NewAdminField)
+ - UpdateField(int, AdminField)
+ - DeleteField(int, int)
+ - GetTableField(int, int)
+ - GetTableFields(int)
+ - CreateTableField(int, NewAdminTableField)
+ - UpdateTableField(int, AdminTableField)
+ - DeleteTableField(int, int)
+ - GetList(int, int)
+ - GetLists(int)
+ - CreateList(int, NewAdminList)
+ - UpdateList(int, AdminList)
+ - DeleteList(int, int)
+ - LoadAssemblyList(int, AdminList)
+ - GetArchiveDocumentMetadata(int, int, Doc)
+ - GetInboxDocumentDetails(int, File)
+ - GetArchiveDocumentFile(int, int, Doc, [string])
+ - GetInboxDocumentFile(int, File, [string])
+ - GetArchiveDocumentThumbnail(int, int, Doc, [string], [int], [int])
+ - UpdateDocumentIndexData(int, int, Doc)
+ - UploadDocument(string)
+ - ImportArchiveDocument(int, int, NewFile, [bool])
+ - ImportInboxDocument(int, FileDetails)
+ - IndexInboxDocument(int, int, int, File, [List<FileField\>])
+ - ExportDocument(int, int, List<FileExport\>, [string])
+ - DeleteArchiveDocument(int, int, Doc)
+ - DeleteInboxDocument(int, File)
+ - TransferArchiveDocument(int, int, int, Doc, [bool])
+ - TransferInboxDocument(int, int, int, File, [bool])
+ - GetDocumentRevisions(int, int, Doc)
+ - GetDocumentQueue(int, int, Doc)
+ - FireDocumentQueueAction(int, int, Doc, Action)
+ - GetSecuredUsersAndGroups()
+ - GetUnsecuredUsersAndGroups()
+ - GetTreeStructure()
+ - GetUserArchivePermissions(int, int, string)
+ - GetUserSearchProperties(int, string)
+ - SetArchiveSecurity(ArchiveSecurity)
+ - SetDatabaseSecurity(DatabaseSecurity)
+ - SetSearchSecurity(SearchSecurity)
+ - SetSearchProperties(SearchSecurity)
+ - CreateUser(User)
+ - DeleteUser(User)
+ - UpdateUser(User)
+ - CreateGroup(Group)
+ - DeleteGroup(Group)
+ - UpdateGroup(Group)
+ - GetGroups()
 
