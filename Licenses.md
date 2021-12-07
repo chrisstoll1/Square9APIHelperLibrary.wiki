@@ -25,7 +25,7 @@ Requests for a license to be deleted from the server. Also deletes the locally c
 ### Returns
 This method returns no data
 # Classes
-## License
+## License Class
 ### Constructor
 The constructor for this class takes no special action
 ### Attributes
