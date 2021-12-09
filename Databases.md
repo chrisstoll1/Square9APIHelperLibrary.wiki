@@ -12,7 +12,7 @@ Requests a list of databases or a specific database from the server
 ### Parameters
 > **databaseId** | *integer* - Optional, a specific ID of a database to return
 ### Returns
-A DatabaseList object
+A [DatabaseList](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#databaselist-class) object
 ## GetAdminDatabases
 
     List<AdminDatabase> Databases = Connection.GetAdminDatabases();
@@ -22,16 +22,16 @@ Requests a list of AdminDatabase from the server using the admin api endpoint.
 ### Parameters
 > **databaseId** | *integer* - Optional, a specific ID of a database to return
 ### Returns
-A List\<AdminDatabase\> objects
+A List\<[AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class)\> objects
 ## CreateDatabase
 	AdminDatabase NewDatabase = new NewAdminDatabase("NewTestDatabase");
 	AdminDatabase Database = Connection.CreateDatabase(NewDatabase);
 ### Description
 Creates a new database on the server
 ### Parameters
-> **database** | *AdminDatabase* - The new database to be created on the server
+> **database** | *[AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class)* - The new database to be created on the server
 ### Returns
-A AdminDatabase object
+A [AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class) object
 ## DeleteDatabase
 
     Connection.DeleteDatabase(Database.Id, true);
@@ -52,9 +52,9 @@ This method returns no data
 ### Description
 Updates the properties of an existing database on the server
 ### Parameters
-> **database** | *AdminDatabase* - The updated database
+> **database** | *[AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class)* - The updated database
 ### Returns
-A AdminDatabase object
+A [AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class) object
 ## RebuildDatabaseIndex
 
     Connection.RebuildDatabaseIndex(Database.Id);
@@ -70,7 +70,7 @@ This method returns no data
 ### Constructor
 The constructor for this class takes no special action
 ### Attributes
-- **Databases** | *List\<Database\>* - List of databases
+- **Databases** | *List\<[Database](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#database-class)\>* - List of databases
 ### Methods
 This class contains no methods
 ## Database Class
@@ -82,7 +82,7 @@ The constructor for this class takes no special action
 ### Methods
 This class contains no methods
 ## AdminDatabase Class
-*This class inherits from Database*
+*This class inherits from [Database](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#database-class)*
 ### Constructor
 The constructor for this class take no special action
 ### Attributes
@@ -90,7 +90,7 @@ The constructor for this class take no special action
 - **Server** | *string* - The SQL instance the database resides in
 ### Methods
 This class contains no methods
-## NewAdminDatabase
+## NewAdminDatabase Class
 *This class inherits from AdminDatabase*
 ### Constructor
 The constructor for this class takes in a single parameter for Name, it then sets the Name of the object to the passed in value. It's used to make database creation easier.
@@ -104,7 +104,7 @@ The constructor for this class takes in a single parameter for Name, it then set
 This class contains no attributes
 ### Methods
 This class contains no methods
-## DBAuth
+## DBAuth Class
 ### Constructor
 The constructor for this class takes no special action
 ### Attributes
