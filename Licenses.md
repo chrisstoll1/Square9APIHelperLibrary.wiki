@@ -21,7 +21,7 @@ A [License](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses
 Requests for a license to be deleted from the server. Also deletes the locally cached license.
 ### Parameters
 
-> **license** | *License* - Optional, a specific license to delete.
+> **license** | *[License](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#license-class)* - Optional, a specific license to delete.
 
 ### Returns
 This method returns no data
