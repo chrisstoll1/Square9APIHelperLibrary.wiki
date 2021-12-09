@@ -10,7 +10,7 @@ Each database in GlobalSearch has an ID and is self-contained. Access to all doc
 ### Description
 Requests a list of databases or a specific database from the server
 ### Parameters
-> **databaseId** | *integer* - Optional, a specific ID of a database to return
+> **databaseId** | *integer* - Optional: a specific ID of a database to return
 ### Returns
 A [DatabaseList](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#databaselist-class) object
 ## GetAdminDatabases
@@ -20,7 +20,7 @@ A [DatabaseList](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Dat
 ### Description
 Requests a list of AdminDatabase from the server using the admin api endpoint.
 ### Parameters
-> **databaseId** | *integer* - Optional, a specific ID of a database to return
+> **databaseId** | *integer* - Optional: a specific ID of a database to return
 ### Returns
 A List\<[AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class)\> objects
 ## CreateDatabase
@@ -41,7 +41,7 @@ Deletes an existing database from the server
 ### Parameters
 > **databaseId** | *integer* - The ID of the database to be deleted
 
-> **drop** | *boolean* - Optional, Determines if the database should be dropped from SQL (false by default)
+> **drop** | *boolean* - Optional: Determines if the database should be dropped from SQL (false by default)
 ### Returns
 This method returns no data
 ## UpdateDatabase
