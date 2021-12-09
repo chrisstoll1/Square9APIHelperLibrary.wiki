@@ -1,3 +1,4 @@
+
 # Introduction
 Licenses are used to authenticate with the Square9API. Each license contains a token, which is passed into each request. By default, the Square9API class will cache any new license that is created and use that for requests.
 
@@ -11,7 +12,7 @@ Requests a new license from the server. Caches the returned license as a public 
 ### Parameters
 This method takes no parameters
 ### Returns
-A License object 
+A [License](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#license-class) object 
 ## DeleteLicense
 
     Connection.DeleteLicense();
