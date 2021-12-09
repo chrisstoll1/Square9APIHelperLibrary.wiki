@@ -13,7 +13,7 @@ Archives are contained within databases. Each archive has its own index fields a
 
 > **archiveId** | *integer* - Optional: The ID of the parent archive
 ### Returns
-A ArchiveList object 
+A [ArchiveList](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#archivelist-class) object 
 ## GetAdminArchives
     List<AdminArchive> archives = Connection.GetAdminArchives(database.Id);
     List<AdminArchive> subArchives = Connection.GetAdminArchives(database.Id, archives[0].Id);
@@ -24,7 +24,7 @@ A ArchiveList object
 
 > **archiveId** | *integer* - Optional: The ID of the parent archive
 ### Returns
-A List\<AdminArchive\> objects 
+A List\<[AdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#adminarchive-class)\> objects 
 ## GetArchiveFields
     List<Field> fields = Connection.GetArchiveFields(database.Id, archive.Id);
 ### Description
@@ -34,7 +34,7 @@ A List\<AdminArchive\> objects
 
 > **archiveId** | *integer* - Optional: The ID of the parent archive
 ### Returns
-A List\<Field\> objects 
+A List\<[Field](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#field-class)\> objects 
 ## CreateArchive
     NewAdminArchive archive = new NewAdminArchive("TestArchiveName"); 
     archive.Fields = new List<int>() { Field1.Id, Field2.Id };
@@ -45,9 +45,9 @@ Creates a new archive under a specified database and archive
 ### Parameters
 > **databaseId** | *integer* - The ID of the database to create the archive under
 
-> **archive** | *NewAdminArchive* - The new archive to be created
+> **archive** | *[NewAdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#newadminarchive-class)* - The new archive to be created
 ### Returns
-A AdminArchive object 
+A [AdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#adminarchive-class) object 
 ## DeleteArchive
     Connection.DeleteArchive(database.Id, archive.Id);
 ### Description
@@ -66,9 +66,9 @@ Edits the properties of an archive
 ### Parameters
 > **databaseId** | *integer* - The ID of the database where the archive resides
 
-> **archive** | *AdminArchive* - The updated archive
+> **archive** | *[AdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#adminarchive-class)* - The updated archive
 ### Returns
-A AdminArchive object 
+A [AdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#adminarchive-class) object 
 ## GetGlobalArchiveOptions
     GlobalArchiveOptions options = Connection.GetGlobalArchiveOptions(database.Id);
 ### Description
@@ -76,7 +76,7 @@ Requests the global archive options from the specified database on the server
 ### Parameters
 > **databaseId** | *integer* - ID of the database to request options from
 ### Returns
-A GlobalArchiveOptions object 
+A [GlobalArchiveOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#globalarchiveoptions-class) object 
 ## UpdateGlobalArchiveOptions
     options.ShowAll = false;
     GlobalArchiveOptions updatedOptions = Connection.UpdateGlobalArchiveOptions(database.Id, options);
@@ -85,9 +85,9 @@ Updates the GlobalArchive Options for the specified database on the server
 ### Parameters
 > **databaseId** | *integer* - ID of the database to update options on
 
-> **globalArchiveOptions** | *GlobalArchiveOptions* - The updated global archive options
+> **globalArchiveOptions** | *[GlobalArchiveOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#globalarchiveoptions-class)* - The updated global archive options
 ### Returns
-A GlobalArchiveOptions object 
+A [GlobalArchiveOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#globalarchiveoptions-class) object 
 ## RebuildArchiveContentIndex
     Connection.RebuildArchiveContentIndex(database.Id, archive.Id, 1000)
 ### Description
@@ -105,7 +105,7 @@ A bool value
 ### Constructor
 The constructor for this class takes no special action
 ### Attributes
- - **Archives** | *List\<Archive\>* - List of archives
+ - **Archives** | *List\<[Archive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#archive-class)\>* - List of archives
 ### Methods
 This class contains no methods
 ## Archive Class
@@ -120,22 +120,22 @@ The constructor for this class takes no special action
 ### Methods
 This class contains no methods
 ## AdminArchive Class
-*This class inherits from Archive*
+*This class inherits from [Archive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#archive-class)*
 ### Constructor
 The constructor for this class takes no special action
 ### Attributes
- - **BasePath** | *BasePath* - The local base path of the archive
+ - **BasePath** | *[BasePath](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#basepath-class)* - The local base path of the archive
  - **CreateBrowse** | *bool* - When true, server will create browse search upon archive creation
  - **Fields** | *List\<integer\>* - List of Field ID's
- - **View** | *Views* - The archive view, if required
+ - **View** | *[Views](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#views-class)* - The archive view, if required
  - **ContentSearch** | *bool* - When true, server will index archive documents for content search
  - **RevisionControl** | *integer* - Revision control setting (0 for null, 1 for Versioning, 2 for Check-in/Check-out)
  - **ConvertPdf** | *bool* - When true, server will convert all added files to PDF
- - **Notifications** | *Notification* - Archive notification
+ - **Notifications** | *[Notification](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#notification-class)* - Archive notification
 ### Methods
 This class contains no methods
 ## NewAdminArchive Class
-*This class inherits from AdminArchive*
+*This class inherits from [AdminArchive](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#adminarchive-class)*
 ### Constructor
 The constructor for this class takes in one *string* parameter for name. It sets the Name of the AdminArchive along with the default base path and browse search settings.  
     public NewAdminArchive(string name)
@@ -203,7 +203,7 @@ The constructor for this class takes no special action
 ### Attributes
  - **Enabled** | *bool* - Indicates whether views are enabled on a given archive
  - **StatusField** | *integer* - Field ID to use as status field
- - **Values** | *List\<ViewValues\>* - List of values to use in view
+ - **Values** | *List\<[ViewValues](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#viewvalue-class)\>* - List of values to use in view
 ### Methods
 This class contains no methods
 ## ViewValue Class
