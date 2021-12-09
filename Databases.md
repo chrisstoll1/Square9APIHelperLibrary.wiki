@@ -86,12 +86,12 @@ This class contains no methods
 ### Constructor
 The constructor for this class take no special action
 ### Attributes
-- **Auth** | *DBAuth* - The authentication settings for the database
+- **Auth** | *[DBAuth](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#dbauth-class)* - The authentication settings for the database
 - **Server** | *string* - The SQL instance the database resides in
 ### Methods
 This class contains no methods
 ## NewAdminDatabase Class
-*This class inherits from AdminDatabase*
+*This class inherits from [AdminDatabase](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Databases#admindatabase-class)*
 ### Constructor
 The constructor for this class takes in a single parameter for Name, it then sets the Name of the object to the passed in value. It's used to make database creation easier.
 
