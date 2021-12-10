@@ -19,4 +19,13 @@
 		 - [GetGlobalArchiveOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#getglobalarchiveoptions)
 		 - [UpdateGlobalArchiveOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#updateglobalarchiveoptions)
 		 - [RebuildArchiveContentIndex](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Archives#rebuildarchivecontentindex)
+	- [Inboxes](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes)
+		- [GetInboxes](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#getinboxes)
+		- [GetInbox](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#getinbox)
+		- [GetAdminInboxes](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#getadmininboxes)
+		- [GetAdminInboxSecurity](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#getadmininboxsecurity)
+		- [GetGlobalInboxOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#getglobalinboxoptions)
+		- [UpdateGlobalInboxOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#updateglobalinboxoptions)
+		- [CreateInbox](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#createinbox)
+		- [DeleteInbox](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#deleteinbox)
 
