@@ -25,6 +25,38 @@ Requests for a license to be deleted from the server. Also deletes the locally c
 
 ### Returns
 This method returns no data
+## GetLicenses
+
+	List<License> licenses = Connection.GetLicenses();
+
+### Description
+Requests a list of all active and inactive licenses from the server
+### Parameters
+This method takes no parameters
+### Returns
+A List\<License\> object
+## ReleaseLicense
+	Connection.ReleaseLicense(license);
+### Description
+Releases a specific license from the server
+### Parameters
+
+> **license** | *[License](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#license-class)* - The specific license to release
+
+> **forceLogout** | *boolean* - When set to true, the server will delete the cached license token, forcing the user to log back in with their credentials
+
+### Returns
+This method returns no data
+## ReleaseAllLicenses
+	Connection.ReleaseAllLicenses();
+### Description
+Releases all licenses from the server
+### Parameters
+
+> **forceLogout** | *boolean* - When set to true, the server will delete the cached license token, forcing the user to log back in with their credentials
+
+### Returns
+This method returns no data
 # Classes
 ## License Class
 ### Constructor
@@ -32,6 +64,7 @@ The constructor for this class takes no special action
 ### Attributes
 
  - **AuthServer** | *string* - Your Domain
+ - **Active** | *boolean* - Indicates whether the license is in active use or not
  - **DateAccessed** | *DateTime* - The day and time the server was accessed
  - **DateCreated** | *DateTime* - The day and time the license was created
  - **Domain** | *string* - Your Domain 
