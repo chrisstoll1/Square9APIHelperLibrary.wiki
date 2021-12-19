@@ -34,7 +34,7 @@ Requests a list of all active and inactive licenses from the server
 ### Parameters
 This method takes no parameters
 ### Returns
-A List\<License\> object
+A List\<[License](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#license-class)\> object
 ## ReleaseLicense
 	Connection.ReleaseLicense(license);
 ### Description
