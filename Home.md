@@ -15,10 +15,10 @@ To start using this library add the [.dll](https://github.com/chrisstoll1/Square
 
 	   Square9API Connection = new Square9API(Endpoint, Username, Password);
 
-3. Before you can start interfacing with the API, you must first get a new license from the server by calling the [method below](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#createlicense)
+3. Before you can start interfacing with the API, you must first get a license from the server by calling the [CreateLicense](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Licenses#createlicense) method
 
 	    Connection.CreateLicense();
-4. Once you've obtained a license, you can call other methods in the library as needed. Below is an example of some code that will loop through and print the ID of each database on the server
+4. Depending on the type of license obtained, you can use most or all of the methods in the Square9API class. Below is an example where we will loop through and print the ID of each database on the server
 
 	    DatabaseList databases = Connection.GetDatabases();
     
