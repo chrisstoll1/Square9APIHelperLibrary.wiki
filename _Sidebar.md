@@ -31,4 +31,11 @@
 		- [UpdateGlobalInboxOptions](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#updateglobalinboxoptions)
 		- [CreateInbox](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#createinbox)
 		- [DeleteInbox](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Inboxes#deleteinbox)
-
+	 - [Searches](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches)
+		- [GetSearches](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#getsearches)
+		- [GetSearchResults](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#getsearchresults)
+		- [GetSearchCount](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#getsearchcount)
+		- [CreateSearch](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#createsearch)
+		- [DeleteSearch](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#deletesearch)
+		- [UpdateSearch](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#updatesearch)
+		- [GetAdminSearches](https://github.com/chrisstoll1/Square9APIHelperLibrary/wiki/Searches#getadminsearches)
